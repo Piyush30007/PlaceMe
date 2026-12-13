@@ -57,4 +57,6 @@ public class Dtos {
                     a.getAppliedAt());
         }
     }
+
+    public record StudentProfileDto(Long id, String fullName, String email, long appCount) {}
 }
